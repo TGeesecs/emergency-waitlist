@@ -10,7 +10,7 @@ app.use(bodyParser.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
 // --- DATABASE CONNECTION ---
-// Configuration matches Lab 12 instructions
+// Configuration
 const pool = new Pool({
     user: 'postgres',
     host: 'localhost',
